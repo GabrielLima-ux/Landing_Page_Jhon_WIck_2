@@ -1,0 +1,22 @@
+.sinopse{
+    padding: 5.6vw;
+
+    &__container{
+        display: flex;
+        align-items: center;
+
+        @media (max-width: 768px){
+            display: block;
+
+            img{
+                height: 400px;
+            }
+        }
+
+        &__content{
+            display: block;
+            margin-left: 50px;
+            text-align: center;
+        }
+    }
+}

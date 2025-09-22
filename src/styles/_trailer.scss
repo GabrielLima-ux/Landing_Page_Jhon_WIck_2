@@ -1,0 +1,15 @@
+.trailer{
+    padding: 5.6vw;
+    text-align: center;
+
+    h2{
+        padding-bottom: 80px;
+    }
+
+    @media (max-width: 768px){
+        iframe{
+            height: 400px;
+            width: 500px;
+        }
+    }
+}
